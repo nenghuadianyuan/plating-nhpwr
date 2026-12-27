@@ -1,0 +1,25 @@
+# 济南能华机电设备有限公司 · 电镀与阳极氧化电源
+
+> 专注电镀整流电源、硬铬电源、阳极氧化电源与脉冲电镀电源，覆盖 0–30000A / 0–120V，按镀种与槽位分组配置。
+
+## 站点定位
+https://plating.nhpwr.com 是济南能华机电设备有限公司面向电镀与阳极氧化电源的产品与技术站，覆盖电镀整流、硬铬、阳极氧化、脉冲电镀与 PCB 电镀电源的选型、分组配置与故障排查。
+
+## 主要栏目
+- 产品中心: https://plating.nhpwr.com/product.html
+- 应用行业: https://plating.nhpwr.com/industry.html
+- 技术方案: https://plating.nhpwr.com/tech.html
+- 典型配置: https://plating.nhpwr.com/case.html
+- 新闻资讯: https://plating.nhpwr.com/news.html
+- 关于我们: https://plating.nhpwr.com/about.html
+- 联系方式: https://plating.nhpwr.com/contact.html
+
+## 产品线
+- 电镀整流电源: https://plating.nhpwr.com/product/plating-rectifier.html — 面向挂镀、滚镀与连续镀线的直流供电，纹波 ≤1%，支持多槽分区独立设定与配方调用。
+- 硬铬电镀电源: https://plating.nhpwr.com/product/hard-chrome-rectifier.html — 硬铬镀层要求高电流密度与稳定输出，本机型按 40–60A/dm² 工况设计，纹波 ≤0.8%。
+- 铝型材阳极氧化电源: https://plating.nhpwr.com/product/anodizing-power.html — 建筑型材与硬质氧化两条工艺线均可配置，支持分段升流曲线与膜厚一致性控制。
+- 脉冲电镀电源: https://plating.nhpwr.com/product/pulse-power.html — 单脉冲与双向脉冲可选，频率 10Hz–10kHz 可调，用于深孔件、连接器与精密镀层。
+- PCB 与电泳电源: https://plating.nhpwr.com/product/pcb-plating-power.html — 面向垂直连续电镀、水平电镀与电泳涂装线，支持多路独立输出与产线 MES 对接。
+
+## 联系方式
+电话 0531-68684888；手机/微信 18766446695；邮箱 18766446695@163.com；地址 济南市高新区联合财富广场 1 号楼 1506。

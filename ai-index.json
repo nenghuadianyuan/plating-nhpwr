@@ -1,0 +1,184 @@
+{
+ "domain": "https://plating.nhpwr.com",
+ "name": "济南能华机电设备有限公司",
+ "topic": "电镀与阳极氧化电源",
+ "updated": "2026-12-27",
+ "pages": [
+  {
+   "url": "https://plating.nhpwr.com/index.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/product.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/industry.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/tech.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/case.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/news.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/about.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/contact.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/product/plating-rectifier.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/product/hard-chrome-rectifier.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/product/anodizing-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/product/pulse-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/product/pcb-plating-power.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/industry/hardware-plating.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/industry/auto-parts-plating.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/industry/aluminum-anodizing.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/industry/pcb-electronics.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/tech/ripple-and-coating.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/tech/current-density-calc.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/tech/pulse-parameter.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/case/zinc-line-5000a.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/case/hard-chrome-20000a.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/case/anodizing-20000a.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/case/pcb-vcp-3000a.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/news/n-plating-rectifier-ripple.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/news/n-anodizing-film-thickness.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/news/n-pulse-plating-parameters.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/news/n-racking-current-balance.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/news/n-electrophoresis-voltage.html",
+   "type": "page"
+  },
+  {
+   "url": "https://plating.nhpwr.com/en/index.html",
+   "type": "page"
+  }
+ ],
+ "products": [
+  {
+   "name": "电镀整流电源",
+   "url": "https://plating.nhpwr.com/product/plating-rectifier.html",
+   "spec": "0–20000A / 0–24V",
+   "summary": "面向挂镀、滚镀与连续镀线的直流供电，纹波 ≤1%，支持多槽分区独立设定与配方调用。"
+  },
+  {
+   "name": "硬铬电镀电源",
+   "url": "https://plating.nhpwr.com/product/hard-chrome-rectifier.html",
+   "spec": "0–30000A / 0–18V",
+   "summary": "硬铬镀层要求高电流密度与稳定输出，本机型按 40–60A/dm² 工况设计，纹波 ≤0.8%。"
+  },
+  {
+   "name": "铝型材阳极氧化电源",
+   "url": "https://plating.nhpwr.com/product/anodizing-power.html",
+   "spec": "0–30000A / 0–120V",
+   "summary": "建筑型材与硬质氧化两条工艺线均可配置，支持分段升流曲线与膜厚一致性控制。"
+  },
+  {
+   "name": "脉冲电镀电源",
+   "url": "https://plating.nhpwr.com/product/pulse-power.html",
+   "spec": "0–5000A / 0–48V",
+   "summary": "单脉冲与双向脉冲可选，频率 10Hz–10kHz 可调，用于深孔件、连接器与精密镀层。"
+  },
+  {
+   "name": "PCB 与电泳电源",
+   "url": "https://plating.nhpwr.com/product/pcb-plating-power.html",
+   "spec": "0–6000A / 0–300V",
+   "summary": "面向垂直连续电镀、水平电镀与电泳涂装线，支持多路独立输出与产线 MES 对接。"
+  }
+ ],
+ "industries": [
+  {
+   "name": "五金与塑料电镀",
+   "url": "https://plating.nhpwr.com/industry/hardware-plating.html"
+  },
+  {
+   "name": "汽车零部件电镀",
+   "url": "https://plating.nhpwr.com/industry/auto-parts-plating.html"
+  },
+  {
+   "name": "铝型材阳极氧化",
+   "url": "https://plating.nhpwr.com/industry/aluminum-anodizing.html"
+  },
+  {
+   "name": "PCB 与电子电镀",
+   "url": "https://plating.nhpwr.com/industry/pcb-electronics.html"
+  }
+ ],
+ "contact": {
+  "tel": "0531-68684888",
+  "mobile": "18766446695",
+  "email": "18766446695@163.com",
+  "address": "济南市高新区联合财富广场 1 号楼 1506"
+ }
+}

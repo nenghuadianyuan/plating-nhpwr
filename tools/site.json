@@ -1,0 +1,163 @@
+{
+ "brand": "电镀与阳极氧化电源",
+ "name": "济南能华机电设备有限公司",
+ "domain": "https://plating.nhpwr.com",
+ "tel": "0531-68684888",
+ "mobile": "18766446695",
+ "email": "18766446695@163.com",
+ "hero_img": "p13.png",
+ "industries": [
+  {
+   "name": "五金与塑料电镀",
+   "brief": "挂镀、滚镀与塑料电镀线，多槽分区供电，纹波与电流稳定性决定外观件合格率。",
+   "intro": [
+    "五金电镀线槽位多、单槽电流差异大，装饰件对光泽与结合力要求高；塑料电镀还要经过活化与化学镀，前处理电流控制更细。",
+    "这类产线的典型做法是按槽位分组配机，各组独立设定，避免一台大机带动全线。"
+   ],
+   "solutions": [
+    "按槽位分组配机，各槽独立设定",
+    "纹波 ≤1%，精密件 ≤0.5%",
+    "配方存储，一键调用",
+    "滚镀按装载量预置电流档位"
+   ],
+   "img": "p13.png",
+   "table": [
+    [
+     "单槽电流",
+     "200–3000A"
+    ],
+    [
+     "电压",
+     "6–12V"
+    ],
+    [
+     "纹波",
+     "≤1%"
+    ],
+    [
+     "配置",
+     "分组配机"
+    ],
+    [
+     "冷却",
+     "风冷 / 水冷"
+    ]
+   ]
+  },
+  {
+   "name": "汽车零部件电镀",
+   "brief": "紧固件、减震杆、装饰条的电镀与硬铬修复，要求批次一致性与可追溯。",
+   "intro": [
+    "汽车件电镀的特点是批量大、批次一致性要求高，且多数客户要求过程数据可追溯。",
+    "把电流曲线、Ah 累计与批次号绑定存储，是这类产线的常规做法。"
+   ],
+   "solutions": [
+    "电流曲线与批次号绑定存储",
+    "Ah 累计用于厚度估算",
+    "硬铬分段升流避免烧焦",
+    "模块冗余降载不停线"
+   ],
+   "img": "p16.png",
+   "table": [
+    [
+     "硬铬电流密度",
+     "40–60A/dm²"
+    ],
+    [
+     "纹波",
+     "≤0.8%"
+    ],
+    [
+     "追溯",
+     "批次 + 曲线 + Ah"
+    ],
+    [
+     "冷却",
+     "水冷"
+    ]
+   ]
+  },
+  {
+   "name": "铝型材阳极氧化",
+   "brief": "建筑型材常规氧化与工业型材硬质氧化，分段升流控制膜厚一致性。",
+   "intro": [
+    "氧化线的核心指标是膜厚一致性与色差控制，两者都依赖恒流精度与升流曲线。",
+    "长料槽还要注意两端电流分布，母排对称布置是基础。"
+   ],
+   "solutions": [
+    "恒流闭环 + 分段升流",
+    "对称母排，多槽偏差 <3%",
+    "硬质氧化专用爬升曲线",
+    "单槽能耗记录"
+   ],
+   "img": "p20.png",
+   "table": [
+    [
+     "常规氧化",
+     "15–24V"
+    ],
+    [
+     "硬质氧化",
+     "40–120V"
+    ],
+    [
+     "稳流精度",
+     "≤±0.5%"
+    ],
+    [
+     "电流",
+     "5000–30000A"
+    ]
+   ]
+  },
+  {
+   "name": "PCB 与电子电镀",
+   "brief": "垂直连续电镀、水平电镀与电泳线，多工位独立输出并与产线节拍联动。",
+   "intro": [
+    "PCB 电镀线工位多、单路电流小、节拍严格，电源必须与输送系统联动，否则会出现局部过镀。",
+    "电泳线则更看重电压精细度与升压曲线。"
+   ],
+   "solutions": [
+    "4–12 路独立输出",
+    "节拍信号联动升降流",
+    "以太网对接 MES",
+    "可编程升压曲线"
+   ],
+   "img": "p12.png",
+   "table": [
+    [
+     "单路电流",
+     "0–1500A"
+    ],
+    [
+     "路数",
+     "4–12"
+    ],
+    [
+     "电压",
+     "0–300V"
+    ],
+    [
+     "通讯",
+     "以太网 / RS485"
+    ]
+   ]
+  }
+ ],
+ "tech": [
+  {
+   "slug": "ripple-and-coating",
+   "title": "纹波与镀层质量：1% 和 5% 的实际差距"
+  },
+  {
+   "slug": "current-density-calc",
+   "title": "电流密度、表面积与整流器容量：一次算清楚"
+  },
+  {
+   "slug": "pulse-parameter",
+   "title": "脉冲电镀的频率、占空比与正反向比怎么定"
+  }
+ ],
+ "top": "<body>\n<div class=\"topbar\"><div class=\"wrap\">\n  <div class=\"tb-l\"><span><i class=\"dot\"></i>电镀电源 · 氧化电源 · 脉冲电源 · 济南</span><span>电流 0–30000A，电压 0–120V</span></div>\n  <div class=\"tb-r\"><a href=\"tel:0531-68684888\">0531-68684888</a><a href=\"mailto:18766446695@163.com\">18766446695@163.com</a><a class=\"lang\" href=\"../en/index.html\">EN</a></div>\n</div></div>\n<header class=\"header\"><div class=\"wrap\"><a class=\"logo\" href=\"../index.html\" aria-label=\"济南能华机电设备有限公司 首页\">\n  <svg class=\"logo-mark\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"1\" y=\"1\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#0F8A6A\"/>\n  <path d=\"M12 34V14h5.6l8.4 12.6V14H32v20h-5.6L18 21.4V34z\" fill=\"#fff\"/><rect x=\"12\" y=\"37\" width=\"24\" height=\"2.6\" fill=\"#0F9D77\"/></svg>\n  <span class=\"logo-txt\"><strong>能华机电</strong><span>PLATING POWER</span></span></a>\n  <nav class=\"nav\" id=\"nav\"><a href=\"../index.html\">首页</a><a href=\"../product.html\">产品中心</a><a href=\"../industry.html\">应用行业</a><a href=\"../tech.html\">技术方案</a><a href=\"../case.html\">典型配置</a><a href=\"../news.html\" class=\"on\">新闻资讯</a><a href=\"../about.html\">关于我们</a><a href=\"../contact.html\">联系我们</a></nav>\n  <div class=\"hd-cta\"><div class=\"hd-tel\">0531-68684888<small>工作日 8:30–17:30</small></div>\n  <a class=\"btn\" href=\"../contact.html\">免费获取选型方案</a>\n  <button class=\"burger\" id=\"burger\" aria-label=\"打开菜单\"><i></i><i></i><i></i></button></div>\n</div></header>\n",
+ "foot": "</main>\n<footer class=\"footer\"><div class=\"wrap\"><div class=\"ft-top\">\n  <div class=\"ft-brand\"><a class=\"logo\" href=\"../index.html\" aria-label=\"济南能华机电设备有限公司 首页\">\n  <svg class=\"logo-mark\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><rect x=\"1\" y=\"1\" width=\"46\" height=\"46\" rx=\"6\" fill=\"#2E74D8\"/>\n  <path d=\"M12 34V14h5.6l8.4 12.6V14H32v20h-5.6L18 21.4V34z\" fill=\"#fff\"/><rect x=\"12\" y=\"37\" width=\"24\" height=\"2.6\" fill=\"#0F9D77\"/></svg>\n  <span class=\"logo-txt\"><strong>能华机电</strong><span>PLATING POWER</span></span></a><p>专注电镀整流电源、硬铬电源、阳极氧化电源与脉冲电镀电源，覆盖 0–30000A / 0–120V，按镀种与槽位分组配置。</p><p>地址：济南市高新区联合财富广场 1 号楼 1506</p></div>\n  <div><h4>产品中心</h4><ul><li><a href=\"../product/plating-rectifier.html\">电镀整流电源</a></li><li><a href=\"../product/hard-chrome-rectifier.html\">硬铬电镀电源</a></li><li><a href=\"../product/anodizing-power.html\">铝型材阳极氧化电源</a></li><li><a href=\"../product/pulse-power.html\">脉冲电镀电源</a></li><li><a href=\"../product/pcb-plating-power.html\">PCB 与电泳电源</a></li></ul></div>\n  <div><h4>快速导航</h4><ul>\n    <li><a href=\"../industry.html\">应用行业</a></li><li><a href=\"../tech.html\">技术方案</a></li>\n    <li><a href=\"../case.html\">典型配置</a></li><li><a href=\"../news.html\">新闻资讯</a></li>\n    <li><a href=\"../about.html\">关于我们</a></li></ul>\n    <h4 style=\"margin-top:22px\">联系方式</h4><ul><li>电话：0531-68684888</li><li>手机/微信：18766446695</li></ul></div>\n  <div><h4>微信咨询</h4><div class=\"ft-qr\"><div><img src=\"../assets/img/qr-wechat.jpg\" alt=\"客服微信二维码\"><small>微信 / WhatsApp<br>+8618766446695</small></div></div>\n  <div class=\"idx-links\"><a href=\"../sitemap.xml\">sitemap</a><a href=\"../robots.txt\">robots</a><a href=\"../llms.txt\">llms.txt</a><a href=\"../ai-index.json\">AI 索引</a><a href=\"../rss.xml\">RSS</a></div></div>\n</div><div class=\"wrap\"><div class=\"ft-bot\"><span>© 2026 济南能华机电设备有限公司　保留所有权利</span><span>济南市高新区联合财富广场 1 号楼 1506　<a href=\"../contact.html\">联系我们</a></span></div></div></div></footer>\n<div class=\"service\" id=\"service\">\n  <a class=\"sbtn acc\" href=\"../contact.html\"><svg viewBox=\"0 0 24 24\"><path d=\"M4 5h16v11H9l-5 4z\"/></svg>询价</a>\n  <a class=\"sbtn\" href=\"tel:0531-68684888\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 4h4l2 5-3 2c1 3 3 5 6 6l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 6c0-1 1-2 2-2z\"/></svg>电话</a>\n  <button class=\"sbtn\" id=\"wxbtn\"><svg viewBox=\"0 0 24 24\"><path d=\"M9 4C5 4 2 6.7 2 10c0 2 1.2 3.7 3 4.8L4.5 17 7 15.6c.6.2 1.3.3 2 .3 3.9 0 7-2.6 7-5.9S12.9 4 9 4z\"/></svg>微信</button>\n  <a class=\"sbtn\" href=\"https://wa.me/8618766446695\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\"><path d=\"M12 3a9 9 0 0 0-7.7 13.6L3 21l4.6-1.2A9 9 0 1 0 12 3z\"/></svg>WA</a>\n  <div class=\"pop\" id=\"wxpop\"><b>微信 · 18766446695</b><img src=\"../assets/img/qr-wechat.jpg\" alt=\"客服微信二维码\"><p>扫码添加，发送工况即可获取选型建议</p></div>\n</div><button class=\"to-top\" id=\"totop\" aria-label=\"回到顶部\">↑</button>\n<script>(function(){var b=document.getElementById('burger'),n=document.getElementById('nav');if(b)b.addEventListener('click',function(){n.classList.toggle('open')});var w=document.getElementById('wxbtn'),p=document.getElementById('wxpop');if(w)w.addEventListener('click',function(e){e.preventDefault();p.classList.toggle('show')});document.addEventListener('click',function(e){if(p&&p.classList.contains('show')&&!p.contains(e.target)&&!w.contains(e.target))p.classList.remove('show')});var t=document.getElementById('totop');if(t)t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});})();</script>\n"
+}
